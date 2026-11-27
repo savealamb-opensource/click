@@ -3,6 +3,8 @@
 Unreleased
 
 - Drop support for Python 3.10. {pr}`3920` {pr}`3921`
+- When `show_envvar=True`, error messages include the environment variable
+  derived from `Context.auto_envvar_prefix`. {issue}`3914`
 - A parameter name that is not a valid Python identifier, or that is a Python
   keyword, is deprecated and raises `TypeError` in Click 9.0. {pr}`3866`
 - An {class}`Option` name written as a Python identifier is deprecated when it
